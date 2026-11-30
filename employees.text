@@ -1,0 +1,8 @@
+create database company_db;
+use company_db;
+create table  employees (id int,name varchar(20),designation varchar(28),department varchar(20),salary double);
+insert into employess 
+values
+(101,'pranay','ph.d','cse',20000),
+(102,'sai','m.tech','ece',90000);
+select* from employees;
