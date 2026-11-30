@@ -1,0 +1,12 @@
+create database  college_db;
+use  college_db;
+create table students(id int,name varchar(90), age int, dep varchar(29),marks double);
+insert into students
+values
+(101,'pranay',21,'cse',90),
+(102, 'kumar',23,'aids',90),
+(103,'uday',10,'eee',89),
+(104,'sai',78,'ece',78);
+select * from students where marks<90;
+update students set name='sura' where id=101;
+select * from students;
